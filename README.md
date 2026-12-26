@@ -22,7 +22,7 @@ Building practical projects to solve real-world problems using data and AI.
 
 ### Connect With Me
 
-- **Twitter:** [[@kundand47](https://github.com/kundand47)](https://x.com/kundan__RD)
+- **Twitter:** [@kundan__RD](https://x.com/kundan__RD)
 - **LinkedIn:** [Kundan Deshmukh](https://www.linkedin.com/in/kundan-deshmukh-0288a3336/)
 
 ---
