@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hey, I'm Kundan Deshmukh 👋
 
-<!--
-**kundand47/kundand47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+3rd-year engineering student passionate about Data Science and Machine Learning.
+Currently learning Python, Data Analysis, Machine Learning, and Deep Learning.
+Building practical projects to solve real-world problems using data and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+### Technical Skills
+
+**Programming Languages**
+- Python
+- SQL
+- Java
+- javascript
+- typescript
+
+**Data Science & Machine Learning**
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- pytorch
+
+**Tools & Technologies**
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+
+
+### Connect With Me
+
+- **GitHub:** [@kundand47](https://github.com/kundand47)
+- **LinkedIn:** [Kundan Deshmukh](https://www.linkedin.com/in/kundan-deshmukh-0288a3336/)
+
+---
+
+*Always learning, building, and exploring the world of Data Science.*
