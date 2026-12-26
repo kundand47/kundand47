@@ -9,27 +9,15 @@ Building practical projects to solve real-world problems using data and AI.
 
 
 
-### Technical Skills
 
-**Programming Languages**
-- Python
-- SQL
-- Java
-- javascript
-- typescript
+### Technical Expertise
 
-**Data Science & Machine Learning**
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- pytorch
+- **Languages:** Python, SQL, Java, JavaScript, TypeScript
+- **Data Science & ML:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, PyTorch
+- **Databases:** MySQL, MongodB
+- **Core CS fundamentals:** Data Structures and Algorithms, Object-Oriented Programming, DBMS, Computer Networks
+- **Tools & Technologies:** Git, GitHub, Jupyter Notebook, VS Code
 
-**Tools & Technologies**
-- Git & GitHub
-- Jupyter Notebook
-- VS Code
 
 
 ### Connect With Me
@@ -39,4 +27,3 @@ Building practical projects to solve real-world problems using data and AI.
 
 ---
 
-*Always learning, building, and exploring the world of Data Science.*
